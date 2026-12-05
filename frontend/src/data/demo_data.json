@@ -1,0 +1,71 @@
+{
+  "is_demo": true,
+  "weather": {
+    "is_demo": true,
+    "status": "demo",
+    "provider": "HimPrahari bundled sample data",
+    "data_kind": "illustrative scenario; not a live observation",
+    "location": "Joshimath reference point, Chamoli (demo scenario)",
+    "precipitation_interval_minutes": 60,
+    "current": {
+      "temperature_c": 18.6,
+      "feels_like_c": 19.2,
+      "relative_humidity_percent": 78,
+      "precipitation_mm": 3.4,
+      "weather_code": 63,
+      "wind_speed_kmh": 12.2,
+      "wind_gusts_kmh": 26.0
+    },
+    "forecast": [
+      { "label": "Now", "precipitation_probability_percent": 55, "precipitation_mm": 3.4 },
+      { "label": "+1h", "precipitation_probability_percent": 62, "precipitation_mm": 4.1 },
+      { "label": "+2h", "precipitation_probability_percent": 70, "precipitation_mm": 5.2 },
+      { "label": "+3h", "precipitation_probability_percent": 64, "precipitation_mm": 3.8 },
+      { "label": "+4h", "precipitation_probability_percent": 48, "precipitation_mm": 2.1 },
+      { "label": "+5h", "precipitation_probability_percent": 32, "precipitation_mm": 0.8 }
+    ]
+  },
+  "warnings": {
+    "is_demo": true,
+    "status": "demo",
+    "source": "Simulated HimPrahari demonstration scenario",
+    "warnings": [
+      {
+        "id": "demo-warning-rainfall",
+        "district": "Chamoli · demo area",
+        "category": "SAMPLE RAINFALL SCENARIO",
+        "summary": "Illustrative heavy-rain scenario: monitor steep slopes and drainage, and follow official guidance in real use.",
+        "severity": "High (simulated)",
+        "color_code": "3"
+      },
+      {
+        "id": "demo-warning-road",
+        "district": "Demo access route A",
+        "category": "SAMPLE CONNECTIVITY SCENARIO",
+        "summary": "Illustrative temporary access disruption for dashboard demonstration; this is not a verified road report.",
+        "severity": "Moderate (simulated)",
+        "color_code": "2"
+      }
+    ]
+  },
+  "community": {
+    "source": "Bundled simulated demonstration data",
+    "updated_at": null,
+    "villages": [
+      { "id": "demo-village-a", "name": "Demo Village A", "district": "Chamoli", "status": "Monitoring (simulated)", "note": "Sample community status record; no live reporting." },
+      { "id": "demo-village-b", "name": "Demo Village B", "district": "Rudraprayag", "status": "Ready (simulated)", "note": "Sample preparedness record for demonstration." },
+      { "id": "demo-village-c", "name": "Demo Village C", "district": "Uttarkashi", "status": "Monitoring (simulated)", "note": "Sample community status record; no live reporting." }
+    ],
+    "roads": [
+      { "id": "demo-road-a", "road": "Demo access route A", "district": "Chamoli", "status": "Caution (simulated)", "note": "Illustrative rain-related access update; not a verified road condition." },
+      { "id": "demo-road-b", "road": "Demo mountain road B", "district": "Rudraprayag", "status": "Open (simulated)", "note": "Sample road status for dashboard demonstration." }
+    ],
+    "sensors": [
+      { "id": "demo-sensor-rain", "sensor": "Demo rain gauge 01", "location": "Sample station · Chamoli", "status": "Simulated reading", "value": 18.4, "unit": "mm/h" },
+      { "id": "demo-sensor-river", "sensor": "Demo river level 01", "location": "Sample station · Rudraprayag", "status": "Simulated reading", "value": 2.7, "unit": "m" }
+    ],
+    "warnings": [
+      { "id": "demo-community-note", "title": "Demo community advisory", "district": "Chamoli", "severity": "Simulated", "summary": "Sample advisory only. Replace with a verified local report before operational use." }
+    ]
+  }
+}

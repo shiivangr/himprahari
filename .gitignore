@@ -1,0 +1,19 @@
+# Node and Vite
+frontend/node_modules/
+frontend/dist/
+frontend/.env*
+!frontend/.env.example
+frontend/.vite/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local tooling and editor state
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
